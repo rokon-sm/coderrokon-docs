@@ -1,10 +1,14 @@
 {
   "colors": {
     "light": {
-      "brand": "#F97316"
+      "brand": "#42251B",
+      "heading": "171717",
+      "text": "#5C554F"
     },
     "dark": {
-      "brand": "#FDBA74"
+      "brand": "#C08A6B",
+      "heading": "#F2F2F2",
+      "text": "#BDB8B4"
     }
   },
   "navigation": {
@@ -152,5 +156,15 @@
   },
   "title": "CoderRokon Docs",
   "name": "CoderRokon Docs",
-  "description": "A Documentation site for CoderRokon's tutorial and snippets."
+  "description": "A Documentation site for CoderRokon's tutorial and snippets.",
+  "template": "atlas",
+  "logo-dark": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690076064-cgljbkxt9or-R.png?fm=auto&auto=compress%2Cformat",
+  "logo-light": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690142921-hh6aehjhuw-R.png?fm=auto&auto=compress%2Cformat",
+  "favicon": {
+    "light": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690142921-hh6aehjhuw-R.png?fm=auto&auto=compress%2Cformat",
+    "dark": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690076064-cgljbkxt9or-R.png?fm=auto&auto=compress%2Cformat"
+  },
+  "background": {
+    "decoration": "gradient"
+  }
 }
