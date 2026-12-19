@@ -176,5 +176,15 @@
   },
   "math": {
     "latex": false
+  },
+  "ai": {
+    "page-actions": [
+      "copy",
+      "download-pdf",
+      "view",
+      "claude",
+      "chatgpt",
+      "mcp"
+    ]
   }
 }
