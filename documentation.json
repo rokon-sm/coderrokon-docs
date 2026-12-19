@@ -157,7 +157,7 @@
   "title": "CoderRokon Docs",
   "name": "CoderRokon Docs",
   "description": "A Documentation site for CoderRokon's tutorial and snippets.",
-  "template": "atlas",
+  "template": "classic",
   "favicon": {
     "light": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690142921-hh6aehjhuw-R.png?fm=auto&auto=compress%2Cformat",
     "dark": "https://blob-cdn.documentation.ai/org-d5a85428-41ab-46c1-a385-50ee4604742e/doc-387b36c4-14c7-4a9d-86d7-c26684b56ee6/1797690076064-cgljbkxt9or-R.png?fm=auto&auto=compress%2Cformat"
