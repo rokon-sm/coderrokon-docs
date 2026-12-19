@@ -1,5 +1,4 @@
 {
-  "name": "Starter Kit",
   "colors": {
     "light": {
       "brand": "#F97316"
@@ -150,5 +149,8 @@
         ]
       }
     ]
-  }
+  },
+  "title": "CoderRokon Docs",
+  "name": "CoderRokon Docs",
+  "description": "A Documentation site for CoderRokon's tutorial and snippets."
 }
