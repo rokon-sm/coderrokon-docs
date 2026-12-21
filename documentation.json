@@ -15,7 +15,8 @@
     "pages": [
       {
         "title": "Introduction",
-        "path": "introduction"
+        "path": "introduction",
+        "icon": "sparkles"
       }
     ]
   },
