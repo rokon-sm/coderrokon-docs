@@ -14,9 +14,19 @@
   "navigation": {
     "pages": [
       {
-        "title": "Introduction",
-        "path": "introduction",
+        "title": "About Rokon",
+        "path": "about-rokon",
         "icon": "sparkles"
+      },
+      {
+        "group": "Sapphire Bot",
+        "pages": [
+          {
+            "title": "Introduction System",
+            "path": "introduction-system",
+            "icon": "fa-solid:hand"
+          }
+        ]
       }
     ]
   },
@@ -52,5 +62,11 @@
       "chatgpt",
       "mcp"
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/introduction",
+      "destination": "/about-rokon"
+    }
+  ]
 }
