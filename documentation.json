@@ -12,15 +12,10 @@
     }
   },
   "navigation": {
-    "dropdowns": [
+    "pages": [
       {
-        "dropdown": "gg",
-        "pages": [
-          {
-            "title": "gggee",
-            "path": "gggee"
-          }
-        ]
+        "title": "Introduction",
+        "path": "introduction"
       }
     ]
   },
